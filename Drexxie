@@ -1,0 +1,4 @@
+git remote add origin https://github.com/YOURNAME/love_page.git
+git add .
+git commit -m "first upload"
+git push -u origin main
